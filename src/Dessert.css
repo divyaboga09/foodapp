@@ -1,0 +1,166 @@
+
+
+* {
+  box-sizing: border-box;
+}
+
+.dessert-page {
+  min-height: 100vh;
+  background-color: #faf8f5;
+  padding: 40px 6%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.dessert-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* Header */
+
+.dessert-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dessert-tag {
+  display: inline-block;
+  color: #e76f28;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.dessert-header h1 {
+  color: #242424;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.dessert-header p {
+  color: #777;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Dessert Grid */
+
+.dessert-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Dessert Card */
+
+.dessert-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #eeeae4;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dessert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.11);
+}
+
+.dessert-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card Content */
+
+.dessert-card-content {
+  padding: 18px;
+}
+
+.dessert-card-content h2 {
+  color: #292929;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 15px;
+  min-height: 27px;
+}
+
+/* Price */
+
+.dessert-details {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 18px;
+}
+
+.dessert-details span {
+  color: #292929;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* Add to Cart Button */
+
+.dessert-card-content button {
+  width: 100%;
+  padding: 12px;
+  background: #f07832;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dessert-card-content button:hover {
+  background: #d95f1e;
+}
+
+.dessert-card-content button:active {
+  transform: scale(0.98);
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .dessert-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Small Tablet */
+
+@media (max-width: 700px) {
+  .dessert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .dessert-header h1 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .dessert-page {
+    padding: 25px 14px;
+  }
+
+  .dessert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dessert-header h1 {
+    font-size: 27px;
+  }
+}
