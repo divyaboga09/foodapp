@@ -36,16 +36,6 @@ function NonVeg() {
     <>
       <div className="nonveg-page">
         <div className="nonveg-container">
-
-          <div className="nonveg-header">
-            <span className="nonveg-tag">DELICIOUS & FRESH</span>
-            <h1>Non-Veg Specials 🍗</h1>
-            <p>
-              Enjoy our mouth-watering collection of delicious
-              non-vegetarian dishes.
-            </p>
-          </div>
-
           <div className="nonveg-grid">
             {nonVegItems.map((item) => (
               <div className="nonveg-card" key={item.id}>
@@ -76,7 +66,7 @@ function NonVeg() {
         </div>
       </div>
 
-      <ToastContainer position="top-center" autoClose={3000} />
+      <ToastContainer position="top-right" autoClose={3000} />
     </>
   );
 }

@@ -1,13 +1,18 @@
 
-import React from 'react'
-import Veg from './Veg'
-import NonVeg from './NonVeg'
-import Dessert from './Dessert'
-import Home from './Home'
-import Cart from './Cart'
-import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
-import { useSelector } from 'react-redux'
-import './App.css'
+import React from 'react';
+import Veg from './Veg';
+import NonVeg from './NonVeg';
+import Dessert from './Dessert';
+import Drinks from './Drinks';
+import Home from './Home';
+import Cart from './Cart';
+import AboutUs from './AboutUs';
+import { BrowserRouter, Link, Route,  Routes, Navigate} from 'react-router-dom';
+import { useSelector } from 'react-redux';
+import './App.css';
+import { FaHome, FaShoppingCart,FaUtensils} from 'react-icons/fa';
+import {  GiBroccoli, GiCakeSlice, GiShrimp} from 'react-icons/gi';
+import { LuCupSoda } from 'react-icons/lu';
 
 function App() {
   let cartItems = useSelector(globalState => globalState.cart);
@@ -16,43 +21,73 @@ function App() {
     <BrowserRouter>
       <div className="app-container">
 
-        <h1 className="main-title">Food Menu</h1>
+        <header className="app-header">
 
-        <nav className="navbar">
-          <Link to="/home" className="nav-card">
-            🏠 Home
-          </Link>
+          <h1 className="main-title">
+            <FaUtensils /> FoodMasti
+          </h1>
 
-          <Link to="/veg" className="nav-card">
-            🥗 Veg
-          </Link>
+          <nav className="navbar">
 
-          <Link to="/nonveg" className="nav-card">
-            🍗 NonVeg
-          </Link>
+            <Link to="/home" className="nav-card">
+              <FaHome /> Home
+            </Link>
 
-          <Link to="/dessert" className="nav-card">
-            🍰 Dessert
-          </Link>
+            <Link to="/veg" className="nav-card">
+              <GiBroccoli /> Veg
+            </Link>
 
-          <Link to="/cart" className="nav-card">
-            🛒 Cart ({cartItems.length})
-          </Link>
-        </nav>
+            <Link to="/nonveg" className="nav-card">
+              <GiShrimp /> NonVeg
+            </Link>
+
+            <Link to="/dessert" className="nav-card">
+              <GiCakeSlice /> Dessert
+            </Link>
+
+            <Link to="/drinks" className="nav-card">
+              <LuCupSoda /> Drinks
+            </Link>
+             <Link to="/aboutus" className="nav-card">
+              About Us
+            </Link>
+
+            <Link to="/cart" className="nav-card">
+              <FaShoppingCart /> Cart ({cartItems.length})
+            </Link>
+
+          
+
+          </nav>
+        </header>
 
         <div className="page-content">
+
           <Routes>
+
+            <Route path="/" element={<Navigate to="/home" />} />
+
             <Route path="/home" element={<Home />} />
+
             <Route path="/veg" element={<Veg />} />
+
             <Route path="/nonveg" element={<NonVeg />} />
+
             <Route path="/dessert" element={<Dessert />} />
+
+            <Route path="/drinks" element={<Drinks />} />
+
             <Route path="/cart" element={<Cart />} />
+
+            <Route path="/aboutus" element={<AboutUs />} />
+
           </Routes>
+
         </div>
 
       </div>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;

@@ -1,0 +1,299 @@
+
+.about-page {
+  width: 100%;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.about-hero {
+  min-height: 350px;
+  padding: 45px;
+  background: linear-gradient(120deg, #fff0e5, #ffe0c7);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  overflow: hidden;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-tag,
+.section-label {
+  color: #d85b16;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  color: #29201b;
+  font-size:  fifty;
+  font-size: 50px;
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.hero-content p {
+  color: #665b54;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.hero-highlight {
+  color: #c45116;
+  font-weight: bold;
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* Hero Illustration */
+.hero-visual {
+  width: 280px;
+  height: 250px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.food-circle {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  background: #d85b16;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 25px;
+  box-shadow: 0 12px 30px #d85b1640;
+}
+
+.food-circle svg {
+  font-size: 55px;
+}
+
+.food-circle span {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.floating-food {
+  position: absolute;
+  background: white;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 5px 15px #0002;
+}
+
+.food-one {
+  top: 5px;
+  left: 15px;
+}
+
+.food-two {
+  top: 15px;
+  right: 5px;
+}
+
+.food-three {
+  bottom: 5px;
+  left: 30px;
+}
+
+.food-four {
+  bottom: 15px;
+  right: 5px;
+}
+
+/* Introduction */
+.about-intro {
+  max-width: 800px;
+  margin: 55px auto 40px;
+  text-align: center;
+}
+
+.about-intro h2 {
+  color: #29201b;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.about-intro p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Feature Cards */
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin: 35px 0 50px;
+}
+
+.feature-card {
+  padding: 28px 22px;
+  background: #fffaf6;
+  border: 1px solid #f4e5da;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px #00000012;
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  background: #ffeadc;
+  color: #d85b16;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin: 0 auto 18px;
+}
+
+.feature-card h3 {
+  color: #333;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.feature-card p {
+  color: #777;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* Mission */
+.about-mission {
+  background: #fff0e5;
+  border-radius: 16px;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 45px;
+}
+
+.mission-icon {
+  min-width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #d85b16;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.about-mission h2 {
+  color: #29201b;
+  margin: 10px 0;
+  font-size: 25px;
+}
+
+.about-mission p {
+  color: #665b54;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* Ending */
+.about-ending {
+  text-align: center;
+  padding: 35px 15px;
+  background: #fffaf6;
+  border-radius: 16px;
+  margin-bottom: 15px;
+}
+
+.ending-star {
+  color: #e99a22;
+  font-size: 30px;
+}
+
+.about-ending h2 {
+  color: #d85b16;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.about-ending p {
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.ending-love {
+  color: #c45116;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .about-hero {
+    padding: 30px;
+  }
+
+  .hero-visual {
+    width: 220px;
+    transform: scale(0.85);
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content p {
+    margin: auto;
+  }
+
+  .hero-highlight {
+    justify-content: center;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-visual {
+    margin-top: 10px;
+  }
+
+  .about-mission {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+  }
+}

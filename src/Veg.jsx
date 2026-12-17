@@ -7,7 +7,7 @@ import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
 const vegItems = [
- { id: 1, name: 'Veg Biryani', price: 180, image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500' },
+ { id: 1, name: 'Veg Biryani', price: 100, image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500' },
   { id: 2, name: 'Paneer Butter Masala', price: 220, image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500' },
   { id: 3, name: 'Masala Dosa', price: 90, image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500' },
   { id: 4, name: 'Veg Fried Rice', price: 150, image: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500' },
@@ -35,7 +35,6 @@ function Veg() {
   return (
     <>
       <div className="veg-container">
-        <h1>Vegetarian Food Items</h1>
 
         <div className="veg-grid">
           {vegItems.map((item) => (
@@ -63,7 +62,7 @@ function Veg() {
         </div>
       </div>
 
-      <ToastContainer position="top-center" autoClose={3000} />
+      <ToastContainer position="top-right" autoClose={3000} />
     </>
   );
 }

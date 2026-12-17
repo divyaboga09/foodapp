@@ -1,5 +1,3 @@
-
-
 import React from 'react';
 import './Dessert.css';
 import { addToCart } from './CartSlice';
@@ -37,16 +35,6 @@ function Dessert() {
     <>
       <div className="dessert-page">
         <div className="dessert-container">
-
-          <div className="dessert-header">
-            <span className="dessert-tag">SWEET MOMENTS</span>
-            <h1>Delicious Desserts 🍰</h1>
-            <p>
-              Treat yourself to our delightful collection
-              of delicious sweets and desserts.
-            </p>
-          </div>
-
           <div className="dessert-grid">
             {dessertItems.map((item) => (
               <div className="dessert-card" key={item.id}>
@@ -77,7 +65,7 @@ function Dessert() {
         </div>
       </div>
 
-      <ToastContainer position="top-center" autoClose={3000} />
+      <ToastContainer position="top-right" autoClose={3000} />
     </>
   );
 }

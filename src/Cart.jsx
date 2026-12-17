@@ -3,14 +3,19 @@ import React from "react";
 import { useSelector, useDispatch } from "react-redux";
 import './Cart.css';
 import { toast, ToastContainer } from "react-toastify";
-import { clearCart, decrementQuantity, incrementQuantity, removeFromCart } from "./CartSlice";
+import {  clearCart, decrementQuantity,  incrementQuantity, removeFromCart} from "./CartSlice";
+import {QRCode} from "react-qr-code";
 
 function Cart() {
   let cartItems = useSelector((globalState) => globalState.cart);
   let dispatch = useDispatch();
 
+  let totalAmount = cartItems.reduce(
+    (total, item) => total + (item.price * item.quantity),0);
+
   return (
     <div className="cart-container">
+
       <ToastContainer position="top-right" autoClose={5000} />
 
       <h1>🛒 My Cart Details</h1>
@@ -20,13 +25,13 @@ function Cart() {
       ) : (
         <>
           <div className="clear-cart">
-  <button onClick={() => {
-    dispatch(clearCart());
-    toast.error("All products removed from cart!");
-  }}>
-    Clear Cart
-  </button>
-</div>
+            <button onClick={() => {
+              dispatch(clearCart());
+              toast.error("All products removed from cart!");
+            }}>
+              Clear Cart
+            </button>
+          </div>
 
           {cartItems.map((item) => (
             <div className="cart-item" key={item.id}>
@@ -38,8 +43,11 @@ function Cart() {
               />
 
               <div className="cart-item-details">
+
                 <h3>Product Name: {item.name}</h3>
+
                 <h3>Price: ₹{item.price}</h3>
+
                 <h3>Quantity: {item.quantity}</h3>
 
                 <h3 className="total-price">
@@ -47,6 +55,7 @@ function Cart() {
                 </h3>
 
                 <div className="cart-buttons">
+
                   <button onClick={() => {
                     dispatch(incrementQuantity(item));
                   }}>
@@ -55,7 +64,9 @@ function Cart() {
 
                   <button onClick={() => {
                     dispatch(removeFromCart(item));
-                    toast.error(`Product ${item.name} removed from cart successfully!`);
+                    toast.error(
+                      `Product ${item.name} removed from cart successfully!`
+                    );
                   }}>
                     Remove
                   </button>
@@ -65,15 +76,25 @@ function Cart() {
                   }}>
                     -
                   </button>
+
                 </div>
               </div>
             </div>
           ))}
+
+          <div className="cart-total">
+            <h1>The Total Amount is: ₹{totalAmount}</h1>
+            <QRCode value = {`upi://pay?pa=divyaboga04@oksbi&pn=DivyaStore&am=${totalAmount.toFixed(2)}&cu=INR`} />
+    </div>
+
+
         </>
       )}
+
     </div>
   );
 }
 
 export default Cart;
+
 
