@@ -5,11 +5,13 @@ import './Cart.css';
 import { toast, ToastContainer } from "react-toastify";
 import {  clearCart, decrementQuantity,  incrementQuantity, removeFromCart} from "./CartSlice";
 import {QRCode} from "react-qr-code";
-
+//create cart components
 function Cart() {
+  //get cart items from redux store
   let cartItems = useSelector((globalState) => globalState.cart);
+  //create dispatch to send actions to redux
   let dispatch = useDispatch();
-
+  //calculate total price of all cart products
   let totalAmount = cartItems.reduce(
     (total, item) => total + (item.price * item.quantity),0);
 

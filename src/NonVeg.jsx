@@ -5,7 +5,7 @@ import { useDispatch } from 'react-redux';
 import { addToCart } from './CartSlice';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
-
+//stores all non veg items in array
 const nonVegItems = [
   { id: 1, name: 'Chicken Biryani', price: 220, image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500' },
   { id: 2, name: 'Chicken 65', price: 180, image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500' },
@@ -28,8 +28,9 @@ const nonVegItems = [
   { id: 19, name: 'Grilled Chicken', price: 250, image: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=500' },
   { id: 20, name: 'Chicken Kebab', price: 200, image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=500' }
 ];
-
+//creates non veg component
 function NonVeg() {
+  //creates dispatch func to send actions to reduc store
   const dispatch = useDispatch();
 
   return (
@@ -70,6 +71,6 @@ function NonVeg() {
     </>
   );
 }
-
+//exports veg component so it can be used in other files
 export default NonVeg;
 

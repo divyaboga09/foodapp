@@ -129,3 +129,26 @@ body {
     padding: 15px;
   }
 }
+.welcome-text {
+  color: #70452F;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.logout-btn {
+  background: #A65D3F;
+  color: white;
+  border: none;
+  padding: 18px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px #0002;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #85472F;
+  transform: translateY(-3px);
+}

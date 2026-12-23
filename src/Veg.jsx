@@ -5,7 +5,7 @@ import { useDispatch } from 'react-redux';
 import { addToCart } from './CartSlice';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
-
+//stores all veg details in an array
 const vegItems = [
  { id: 1, name: 'Veg Biryani', price: 100, image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500' },
   { id: 2, name: 'Paneer Butter Masala', price: 220, image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500' },
@@ -28,8 +28,9 @@ const vegItems = [
   { id: 19, name: 'Dal Tadka', price: 130, image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500' },
   { id: 20, name: 'Veg Thali', price: 200, image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500' }
 ];
-
+//creates veg component
 function Veg() {
+  //creates dispatch func to send actions to redux store
   const dispatch = useDispatch();
 
   return (
@@ -61,10 +62,10 @@ function Veg() {
           ))}
         </div>
       </div>
-
+      {/* display toast msg at top right for 2 sec*/}
       <ToastContainer position="top-right" autoClose={3000} />
     </>
   );
 }
-
+//exports veg component so it can be used in other files
 export default Veg;
