@@ -8,7 +8,7 @@ import Cart from './Cart';
 import AboutUs from './AboutUs';
 import Register from './Register';
 import Login from './Login';
-
+import MyOrders from './MyOrders';
 import { BrowserRouter, Link, Route,  Routes,  Navigate} from 'react-router-dom';
 
 import { useSelector } from 'react-redux';
@@ -19,6 +19,7 @@ import {FaHome, FaShoppingCart,FaUtensils} from 'react-icons/fa';
 import { GiBroccoli, GiCakeSlice, GiShrimp} from 'react-icons/gi';
 
 import { LuCupSoda } from 'react-icons/lu';
+
 //main app component
 function App() {
   //getting cart items from redux global state
@@ -103,24 +104,16 @@ function App() {
           <Routes>
 
             <Route path="/" element={<Navigate to="/home" />} />
-
             <Route path="/home" element={<Home />} />
-
             <Route path="/veg" element={<Veg />} />
-
             <Route path="/nonveg" element={<NonVeg />} />
-
             <Route path="/dessert" element={<Dessert />} />
-
             <Route path="/drinks" element={<Drinks />} />
-
             <Route path="/cart" element={<Cart />} />
-
             <Route path="/aboutus" element={<AboutUs />} />
-
             <Route path="/register" element={<Register />} />
-
             <Route path="/login" element={<Login />} />
+            <Route path="/myorders" element={<MyOrders/>} />
 
           </Routes>
 
